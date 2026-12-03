@@ -27,7 +27,6 @@ if app.config["APP_ENV"] == "production":
     missing = [key for key, value in (
         ("APP_USERNAME", app.config["APP_USERNAME"]),
         ("APP_PASSWORD", app.config["APP_PASSWORD"]),
-        ("DATABASE_URL", os.environ.get("DATABASE_URL")),
     ) if not value]
     if missing:
         raise RuntimeError("Required production environment variables are missing: "
